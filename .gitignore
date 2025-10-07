@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# environments
+myenv/
+.venv/
+
+# macOS artifacts
+.DS_Store
